@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ilyass Bamou — Deep learning, agentic systems &amp; vision-language models</title>
+  <meta name="description" content="Ilyass Bamou, deep learning engineer (École Polytechnique, Télécom SudParis). Deep learning, agentic systems, vision-language models and computer vision. Open to AI roles and PhD positions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/img/favicon.svg">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="./">ilyass<span>.</span>bamou</a>
+    <nav><ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#professional">Professional</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#posters">Posters</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <!-- ================= HERO ================= -->
+  <div class="hero no-photo">
+    <div>
+      <span class="status"><i></i>Open to AI roles and PhD positions · Paris</span>
+      <h1>Ilyass <em>Bamou</em></h1>
+      <p class="role">Deep learning <span>·</span> Agentic systems <span>·</span> VLMs <span>·</span> Computer vision</p>
+      <p class="lead">Engineer trained at <strong>École Polytechnique</strong> and <strong>Télécom SudParis</strong>.
+        I worked on forecasting models at <strong>TotalEnergies</strong>, on multi-agent workflows at
+        <strong>CAST</strong>, and on medical imaging research at <strong>IP Paris</strong>.</p>
+      <div class="ctas">
+        <a class="btn" href="#projects">See my projects ↓</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+        <!-- CV: to show the CV buttons, put the PDFs in a cv/ folder and delete the two comment markers around these lines.
+        <a class="btn ghost" href="cv/Ilyass_Bamou_CV_Research.pdf">CV · research ↗</a>
+        <a class="btn ghost" href="cv/Ilyass_Bamou_CV_Industry.pdf">CV · industry ↗</a>
+        -->
+      </div>
+      <div class="focus" aria-label="Current focus">
+        <span class="chip plain">PyTorch</span><span class="chip plain">Hugging Face</span><span class="chip plain">LangGraph</span>
+      </div>
+    </div>
+<!-- HIDDEN: portrait. Put your photo in assets/img/portrait.jpg, then delete this line and "END HIDDEN" below.
+    <figure class="portrait">
+      <img src="assets/img/portrait.jpg" alt="Portrait of Ilyass Bamou">
+    </figure>
+    END HIDDEN -->
+  </div>
+
+  <!-- HIDDEN: facts strip. Delete this comment line and the "END HIDDEN" line to show it again.
+  <div class="facts reveal">
+    <div><b>4</b><span>industry &amp; research roles</span></div>
+    <div><b>2</b><span>posters, one accepted at an AI conference</span></div>
+    <div><b>3</b><span>hackathon certificates</span></div>
+    <div><b>2026</b><span>MSc, École Polytechnique</span></div>
+  </div>
+  END HIDDEN -->
+
+  <!-- ================= PROJECTS =================
+       Each card: .prob = the problem in one line, ul.did = what I built (technical, short). -->
+  <section id="projects">
+    <div class="sec-head">
+      <div><span class="eyebrow"><b>01</b></span><h2>Projects</h2></div>
+    </div>
+    <div class="grid">
+      <a class="card feature reveal" href="https://github.com/IlyassBamou/YOLOv8">
+        <div class="body">
+          <div class="meta"><span>Computer vision</span><span>2026</span></div>
+          <h3>YOLOv8n, reimplemented from scratch</h3>
+          <p class="prob">Can a production detector be rebuilt layer by layer and still give exactly the official outputs?</p>
+          <ul class="did">
+            <li>Backbone and PAN-FPN neck written as my own PyTorch modules</li>
+            <li>Ultralytics' trained weights mapped into them, outputs checked layer by layer (max |Δ| = 0)</li>
+            <li>Inference on images and video, plus a latency study over input sizes</li>
+          </ul>
+          <div class="kpis"><div><b>270/270</b><span>tensors loaded</span></div><div><b>81/81</b><span>boxes matched</span></div><div><b>3.16 M</b><span>parameters</span></div></div>
+          <div class="tags"><span class="chip">Object detection</span><span class="chip">PyTorch</span><span class="chip">Ultralytics</span></div>
+          <span class="go" aria-hidden="true">↗</span>
+        </div>
+        <div class="shot"><img src="assets/img/yolo-bus.jpg" alt="YOLOv8 detections on a street scene"></div>
+      </a>
+
+      <a class="card reveal" href="https://github.com/IlyassBamou/HackPsyAssistant">
+        <span class="go" aria-hidden="true">↗</span>
+        <div class="meta"><span>Hackathon</span><span>2026</span></div>
+        <h3>HackPsy Assistant</h3>
+        <p class="prob">Psychiatrists have little signal on their patients between consultations.</p>
+        <ul class="did">
+          <li>Whisper-small speech-to-text</li>
+          <li>XLM-RoBERTa fine-tuned for multi-label regression on 5 clinical axes (masked BCE)</li>
+          <li>EMA and slope-based alerts for the clinician; LLM companion with fallbacks</li>
+        </ul>
+        <div class="tags"><span class="chip">Speech</span><span class="chip">Transformers</span><span class="chip">LLM</span></div>
+      </a>
+
+      <div class="card reveal">
+        <div class="meta"><span>Genopole hackathon</span></div>
+        <h3>Oral pathology segmentation</h3>
+        <p class="prob">Screening oral diseases from intra-oral photos.</p>
+        <ul class="did">
+          <li>Fine-tuned YOLOv8-seg for detection and instance masks</li>
+          <li>4 classes: caries, gingivitis, benign and malignant lesions</li>
+        </ul>
+        <div class="tags"><span class="chip">Instance segmentation</span><span class="chip">Medical imaging</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROFESSIONAL ================= -->
+  <section id="professional">
+    <div class="sec-head"><div><span class="eyebrow"><b>02</b></span><h2>Professional</h2></div></div>
+    <div class="jobs">
+      <article class="job highlight reveal">
+        <div class="when">Apr – Sep 2026<span class="co">TotalEnergies</span>Paris</div>
+        <div>
+          <h3>Deep Learning Engineer, solar production forecasting</h3>
+          <p>Designed a new architecture based on multi-task learning and a linear model, and benchmarked it against
+            the state-of-the-art Temporal Fusion Transformer (TFT): it reaches comparable accuracy on the solar
+            forecasting use case. The work was accepted at TotalEnergies' AI conference.</p>
+          <a class="badge" href="#posters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M12 16v5M8 21h8M7 12l3-3 2 2 5-5"/></svg>
+            <span>Work accepted at <strong>MATHIAS Days 2026</strong>, TotalEnergies' AI conference, and presented as a poster ↓</span></a>
+          <div class="tags"><span class="chip">Time series</span><span class="chip">Multi-task learning</span><span class="chip">Benchmarking</span></div>
+        </div>
+      </article>
+      <article class="job reveal">
+        <div class="when">Jan – Mar 2026<span class="co">CAST Software</span>Paris</div>
+        <div>
+          <h3>Agentic workflows &amp; benchmarking</h3>
+          <p>Designed, optimised and evaluated multi-agent workflows with ReAct and Agent-to-Agent (A2A) protocols in
+            LangGraph, with tracing and evaluation in LangSmith.</p>
+          <div class="tags"><span class="chip">Agentic AI</span><span class="chip">LangGraph</span><span class="chip">A2A</span><span class="chip">Evaluation</span></div>
+        </div>
+      </article>
+      <article class="job reveal">
+        <div class="when">Sep 2024 – Jun 2025<span class="co">IP Paris</span>Télécom SudParis</div>
+        <div>
+          <h3>Research assistant, machine learning for biomedical data</h3>
+          <p>Three case studies: a convolutional autoencoder for pneumonia anomaly detection on chest X-rays, a
+            liver-transplant prioritisation model (93% accuracy), and clustering of EEG functional connectivity
+            in Alzheimer's and frontotemporal dementia.</p>
+          <a class="badge" href="#posters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M12 16v5M8 21h8M7 12l3-3 2 2 5-5"/></svg>
+            <span>Presented as a poster ↓</span></a>
+          <div class="tags"><span class="chip">Anomaly detection</span><span class="chip">Medical imaging</span><span class="chip">EEG</span></div>
+        </div>
+      </article>
+      <article class="job reveal">
+        <div class="when">Jun – Aug 2024<span class="co">High Commission for Planning</span>Morocco</div>
+        <div>
+          <h3>Computer vision engineer</h3>
+          <p>Segmented urban green spaces from satellite imagery with a U-Net model, to compute the UN indicator SDG 11.7.</p>
+          <div class="tags"><span class="chip">U-Net</span><span class="chip">Segmentation</span><span class="chip">Remote sensing</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section id="education">
+    <div class="sec-head"><div><span class="eyebrow"><b>03</b></span><h2>Education</h2></div></div>
+    <div class="schools">
+      <div class="school reveal">
+        <div class="logo-band"><img src="assets/img/logos/polytechnique-ipparis.png" alt="École Polytechnique and Institut Polytechnique de Paris logos"></div>
+        <span class="when">2025 – 2026</span>
+        <h3>MSc in Data Science</h3>
+        <span class="org">École Polytechnique · IP Paris</span>
+      </div>
+      <div class="school reveal">
+        <div class="logo-band"><img src="assets/img/logos/telecom-sudparis-ipparis.png" alt="Télécom SudParis and Institut Polytechnique de Paris logos"></div>
+        <span class="when">2023 – 2026</span>
+        <h3>Diplôme d'ingénieur (MEng), Data Science &amp; Applied Mathematics</h3>
+        <span class="org">Télécom SudParis · IP Paris</span>
+      </div>
+      <div class="school reveal">
+        <div class="logo-band small"><img src="assets/img/logos/lydex.png" alt="Lycée Mohammed VI d'Excellence logo"></div>
+        <span class="when">2021 – 2023 · Morocco</span>
+        <h3>CPGE, Mathematics &amp; Physics</h3>
+        <span class="org">Lycée Mohammed VI d'Excellence</span>
+        <p>The most selective preparatory program in Morocco.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= POSTERS & COMPETITIONS ================= -->
+  <section id="posters">
+    <div class="sec-head"><div><span class="eyebrow"><b>04</b></span><h2>Posters &amp; competitions</h2></div></div>
+    <div class="posters">
+      <figure class="poster reveal">
+        <a href="assets/img/poster-mathias-2026.jpg"><img src="assets/img/poster-mathias-2026.jpg" alt="Ilyass Bamou next to his poster 'Day-ahead forecasting of solar production' at MATHIAS Days 2026" loading="lazy"></a>
+        <figcaption><span class="when">MATHIAS Days 2026 · TotalEnergies</span>
+          <h3>Day-ahead forecasting of solar production</h3>
+          <p>Accepted at TotalEnergies' AI conference and presented as a poster. Content blurred: internal work.</p></figcaption>
+      </figure>
+      <figure class="poster reveal">
+        <a href="assets/img/poster-ipparis.jpg"><img src="assets/img/poster-ipparis.jpg" alt="Poster 'Apprentissage automatique pour le traitement et l'analyse de données biomédicales'" loading="lazy"></a>
+        <figcaption><span class="when">Télécom SudParis · IP Paris · 2025</span>
+          <h3>Machine learning for biomedical data: three case studies</h3>
+          <p>Liver transplantation, EEG brain connectivity and pneumonia detection.</p></figcaption>
+      </figure>
+    </div>
+    <div class="awards">
+      <div class="award reveal"><img src="assets/img/cert-nasa-space-apps-2024.jpg" alt="" loading="lazy">
+        <div><h3>NASA International Space Apps Challenge · 2024</h3>
+          <p>Galactic Problem Solver. Built an LSTM that detects seismic events in Apollo (Moon) and InSight (Mars) recordings.</p>
+          <a href="assets/img/cert-nasa-space-apps-2024.jpg">certificate ↗</a></div></div>
+      <div class="award reveal"><img src="assets/img/cert-hiparis-2026.jpg" alt="" loading="lazy">
+        <div><h3>Hi! PARIS Hi!ckathon · 2026</h3><p>HEC Paris × IP Paris</p>
+          <a href="assets/img/cert-hiparis-2026.jpg">certificate ↗</a></div></div>
+      <div class="award reveal"><img src="assets/img/cert-hiparis-2025.jpg" alt="" loading="lazy">
+        <div><h3>Hi! PARIS Hi!ckathon · 2025</h3><p>HEC Paris × IP Paris</p>
+          <a href="assets/img/cert-hiparis-2025.jpg">certificate ↗</a></div></div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact">
+    <div class="contact-card reveal">
+      <span class="eyebrow"><b>05</b> Contact</span>
+      <h2>Let's <em>talk</em>.</h2>
+      <p class="lead">I'm open to AI roles, full-time or PhD.</p>
+      <a class="big-mail" href="mailto:ilyass.bamou@polytechnique.edu">ilyass.bamou@polytechnique.edu</a>
+      <div class="links">
+        <a href="https://github.com/IlyassBamou">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/ilyass-bamou/">LinkedIn ↗</a>
+        <!-- CV: delete the two comment markers around these lines to show the CV links here too.
+        <a href="cv/Ilyass_Bamou_CV_Research.pdf">CV, research ↗</a>
+        <a href="cv/Ilyass_Bamou_CV_Industry.pdf">CV, industry ↗</a>
+        -->
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot"><div class="wrap"><span>© 2026 Ilyass Bamou</span><span>Paris, France</span></div></footer>
+
+<script>
+  // Header border on scroll + fade-in of sections as they enter the screen.
+  const head = document.querySelector('.site-head');
+  addEventListener('scroll', () => head.classList.toggle('scrolled', scrollY > 8), { passive: true });
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
